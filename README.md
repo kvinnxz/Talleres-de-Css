@@ -46,3 +46,34 @@ Las siguientes imágenes muestran distintos niveles resueltos del juego:
 
 ---
 
+##  Taller 4 - Flexbox Zombies,
+
+**Juego:** [https://mastery.games/flexboxzombies/](https://mastery.games/flexboxzombies/) Flexbox Zombies es un juego en línea que enseña Flexbox mediante una narrativa donde debes defenderte de zombis. A través de niveles, se refuerzan conceptos como:
+
+- `justify-content`,
+- `align-items`,
+- `flex-direction`,
+- `order`,
+- entre otros.,
+
+### 📷 Capturas de pantalla
+
+Las siguientes imágenes muestran distintos niveles resueltos del juego:
+
+- ![01](https://i.ibb.co/GQnmXtmY/image.png)
+- ![02](https://i.ibb.co/Ng7yyQjy/image.png)
+- ![03](https://i.ibb.co/TMXj71KX/image.png)
+- ![04](https://i.ibb.co/v63jgj2t/image.png)
+- ![05](https://i.ibb.co/prkqvNc6/image.png)
+- ![06](https://i.ibb.co/v63jgj2t/image.png)
+- ![07](https://i.ibb.co/v63jgj2t/image.png)
+
+\---
+
+## Conclusiones,
+
+- **Flexbox Froggy** es ideal para introducirse en Flexbox.,
+- **Flexbox Zombies** es útil para reforzar conceptos con una narrativa más avanzada.,
+- Ambas herramientas son complementarias y recomendadas para aprender diseño con CSS de manera visual e interactiva.,
+
+\---
